@@ -2,8 +2,6 @@
 
 A news portal built with **Laravel 9**: a public front end plus an administration area with its own authentication guard.
 
-> Learning project from 2022, kept public as part of my Laravel history. For my current work, see [TaskEz](https://github.com/im-sqtch/taskez) and my [profile](https://github.com/im-sqtch).
-
 ## What it does
 
 - Separate `admin` guard and middleware, so admins and site users never share a session
